@@ -56,3 +56,14 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
   .rf *, .rf *::after { animation: none !important; transition: none !important; }
 }
+
+/* Clean navy background in place of the logo image */
+.rf-hero {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(96,165,250,.28), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(59,130,246,.30), transparent 45%),
+    linear-gradient(135deg, #061433, #0a1f44 50%, #173a7a);
+  background-size: 140% 140%;
+  animation: rf-glow 12s ease-in-out infinite alternate;
+}
+@keyframes rf-glow { from { background-position: 0% 0%; } to { background-position: 100% 100%; } }
