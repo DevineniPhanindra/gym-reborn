@@ -11,8 +11,6 @@ const features = [
 ];
 
 const contacts = [
-  ["telephone", "Phone", "+91 79954 09742", "tel:+XXXXXXXXX"],
-  ["whatsapp", "WhatsApp", "+91 79954 09742", "https://wa.me/91XXXXXXXX"],
   ["envelope", "Email", "phanindra.devineni869@gmail.com", "mailto:phanindra.devineni869@gmail.com"],
 ];
 
@@ -25,8 +23,8 @@ const faqs = [
 function enquire(e) {
   e.preventDefault();
   const data = new FormData(e.target);
-  const text = `Hi, I am ${data.get("name")} (${data.get("phone")}). I would like to know about Reborn Fitness.`;
-  window.open(`https://wa.me/917995409742?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+  const body = `Hi, I am ${data.get("name")}. ${data.get("message")}`;
+  window.location.href = `mailto:phanindra.devineni869@gmail.com?subject=Gym enquiry&body=${encodeURIComponent(body)}`;
 }
 
 function Home() {
@@ -51,8 +49,8 @@ function Home() {
         <form className="rf-form" onSubmit={enquire}>
           <h2>Enquire now</h2>
           <input name="name" placeholder="Your name" aria-label="Your name" required />
-          <input name="phone" type="tel" placeholder="Phone number" aria-label="Phone number" required />
-          <button type="submit">Send on WhatsApp</button>
+          <input name="message" placeholder="Your question" aria-label="Your question" required />
+          <button type="submit">Send by email</button>
         </form>
       </header>
 
