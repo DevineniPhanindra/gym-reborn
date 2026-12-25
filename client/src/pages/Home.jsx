@@ -35,7 +35,7 @@ function Home() {
         <div>
           <a href="#features">Features</a>
           <a href="#contact">Contact</a>
-          <Link to="/login" className="rf-btn">Admin Login</Link>
+          <Link to="/login" className="rf-btn">Login</Link>
         </div>
       </nav>
 
