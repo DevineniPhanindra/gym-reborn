@@ -18,3 +18,10 @@ html { scroll-behavior: smooth; }
 .rf-card h3 { font-size: 1.1rem; margin: 12px 0 8px; }
 .rf-card p { color: #475569; margin: 0; }
 .rf-footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 24px; }
+
+/* Glowing underline on buttons */
+.rf .rf-btn { position: relative; }
+.rf .rf-btn::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 3px; border-radius: 3px; background: #a3e635; box-shadow: 0 0 8px #a3e635, 0 0 18px #a3e635; transform: scaleX(0); transition: transform .35s ease; }
+.rf .rf-btn:hover::after, .rf .rf-btn:focus-visible::after { transform: scaleX(1); }
+@media (hover: none) { .rf .rf-btn:active::after { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .rf .rf-btn::after { transition: none; } }
