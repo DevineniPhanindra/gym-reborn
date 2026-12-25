@@ -78,3 +78,16 @@ html { scroll-behavior: smooth; }
 .rf-nav a:not(.rf-btn):hover::after, .rf-nav a:not(.rf-btn):focus-visible::after { transform: scaleX(1); }
 .rf-nav .rf-btn { padding: 9px 20px; margin: 0; }
 @media (max-width: 520px) { .rf-nav { justify-content: center; } .rf-nav > div { justify-content: center; gap: 20px; } }
+
+/* Landing page layout */
+.rf-split { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: center; text-align: left; }
+.rf-split > div { flex: 1 1 320px; max-width: 580px; }
+.rf-split p { margin-left: 0; }
+.rf-form { flex: 0 1 340px; display: grid; gap: 14px; padding: 28px; border-radius: 16px; background: #ffffff; color: #0a1f44; box-shadow: 0 20px 45px rgba(0,0,0,.3); animation: rf-up .8s ease .4s both; }
+.rf-form h2 { font-size: 1.4rem; font-weight: 700; margin: 0; }
+.rf-form input { padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+.rf-form button { padding: 12px; border: 0; border-radius: 8px; background: #0a1f44; color: #ffffff; font-weight: 600; cursor: pointer; }
+.rf-faq { max-width: 760px; }
+.rf-faq details { text-align: left; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; }
+.rf-faq summary { font-weight: 600; cursor: pointer; }
+.rf-faq p { margin: 10px 0 0; color: #475569; }
